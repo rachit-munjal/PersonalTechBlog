@@ -45,8 +45,8 @@ This is my personal space to write about web development, programming tips, and 
 
 ```bash
 # Clone the repo
-git clone https://github.com/adityawalia7/adityawalia-blog.git
-cd adityawalia-blog
+git clone https://github.com/rachit-munjal/PersonalTechBlog.git
+cd personalBlog
 
 # Install dependencies
 yarn install
@@ -71,10 +71,9 @@ layout: PostLayout
 
 Start writing in **Markdown** with **JSX** components!
 
-🌐 Live Website
-👉 https://adityawalia-blog.vercel.app
+
 
 📸 Preview
 Home	Blog Post
 
-Built by Aditya Walia and Harmanjot Kaur
+Built by Rachit Munjal
