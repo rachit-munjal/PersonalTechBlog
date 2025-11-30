@@ -72,8 +72,4 @@ layout: PostLayout
 Start writing in **Markdown** with **JSX** components!
 
 
-
-📸 Preview
-Home	Blog Post
-
 Built by Rachit Munjal
